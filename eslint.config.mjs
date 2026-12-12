@@ -35,7 +35,8 @@ const eslintConfig = defineConfig([
   {
     // Next.js требует default export в этих файлах
     files: [
-      'src/app/**/{page,layout,loading,error,global-error,not-found,template,default}.tsx',
+      'src/app/**/{page,layout,loading,error,global-error,not-found,template,default,icon,apple-icon}.tsx',
+      'src/proxy.ts',
       'src/i18n/request.ts',
       '*.config.{js,mjs,ts}',
     ],
