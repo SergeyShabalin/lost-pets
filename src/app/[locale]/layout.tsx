@@ -1,11 +1,12 @@
+import { routing } from '@/i18n/routing'
+import { BRAND_COLOR } from '@/shared/config/brand'
+import { QueryProvider } from '@/shared/providers/QueryProvider'
 import type { Metadata, Viewport } from 'next'
 import { hasLocale, NextIntlClientProvider } from 'next-intl'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import { Inter } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import type { ReactNode } from 'react'
-import { routing } from '@/i18n/routing'
-import { BRAND_COLOR } from '@/shared/config/brand'
 import '../globals.css'
 
 const inter = Inter({
@@ -35,6 +36,7 @@ export const generateMetadata = async ({ params }: LocaleParams): Promise<Metada
   return {
     title: t('title'),
     description: t('description'),
+    icons: { icon: '/favicon.ico' },
   }
 }
 
@@ -49,9 +51,11 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
 
   return (
     <html lang={locale} className={inter.variable}>
-    <body>
-    <NextIntlClientProvider>{children}</NextIntlClientProvider>
-    </body>
+      <body>
+        <NextIntlClientProvider>
+          <QueryProvider>{children}</QueryProvider>
+        </NextIntlClientProvider>
+      </body>
     </html>
   )
 }

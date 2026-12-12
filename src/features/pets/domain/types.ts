@@ -18,13 +18,14 @@ export interface Pet {
 
 export interface PetsFilters {
   q?: string
-  species?: string
-  district?: District
+  species?: ReadonlyArray<string>
+  district?: ReadonlyArray<District>
   status?: PetStatus
 }
 
 export interface PetsQuery extends PetsFilters {
-  sort: SortOrder
+  /** Без значения: по релевантности при поиске, иначе сначала новые. */
+  sort?: SortOrder
   /** Непрозрачный курсор из предыдущего ответа. */
   cursor?: string
   limit: number

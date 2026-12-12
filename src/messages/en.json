@@ -1,11 +1,32 @@
 {
   "Metadata": {
-    "title": "Lost Pets: search and find",
-    "description": "Find lost pets in Belgrade or help someone reunite with theirs."
+    "title": "Lost pets of Barič",
+    "description": "The latest posts from Barič."
   },
   "Home": {
-    "title": "Lost pets of Belgrade",
-    "subtitle": "The listings feed is coming soon."
+    "title": "Lost pets of Barič",
+    "subtitle": "The latest posts from Barič."
+  },
+  "PetsFeed": {
+    "errorTitle": "Could not load listings",
+    "errorDescription": "Check your connection and try again.",
+    "retry": "Try again",
+    "emptyTitle": "Nothing found",
+    "emptyDescription": "No listings match your filters yet.",
+    "loading": "Loading listings"
+  },
+  "Pet": {
+    "ageUnknown": "Age unknown",
+    "ageMonths": "{count, plural, one {# month} other {# months}}",
+    "ageYears": "{count, plural, one {# year} other {# years}}",
+    "dateLost": "Lost on {date}",
+    "dateFound": "Found on {date}",
+    "dateSeeking": "Reported on {date}"
+  },
+  "PhotoCarousel": {
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "goTo": "Photo {number} of {total}"
   },
   "Species": {
     "cat": "Cat",
@@ -38,5 +59,19 @@
     "mladenovac": "Mladenovac",
     "obrenovac": "Obrenovac",
     "sopot": "Sopot"
+  },
+  "Filters": {
+    "search": "Search by name or description",
+    "species": "Species",
+    "district": "District",
+    "status": "Status",
+    "anyStatus": "Any status",
+    "sort": "Sort",
+    "relevance": "Most relevant",
+    "reset": "Reset filters"
+  },
+  "Dropdown": {
+    "searchPlaceholder": "Search the list",
+    "noResults": "No results"
   }
 }

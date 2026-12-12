@@ -1,0 +1,25 @@
+.switcher {
+    position: sticky;
+    z-index: 6;
+    top: 0;
+    display: flex;
+    gap: var(--space-1);
+    align-items: center;
+    justify-content: flex-end;
+    height: 52px;
+    background: var(--color-bg);
+}
+
+.button {
+    cursor: pointer;
+    min-width: 44px;
+    min-height: 36px;
+    background: none;
+    border: 0;
+    border-radius: var(--radius-sm);
+
+    &[aria-current='true'] {
+        color: var(--color-primary-contrast);
+        background: var(--color-primary);
+    }
+}

@@ -1,0 +1,56 @@
+.grid {
+    display: grid;
+}
+
+.card {
+    overflow: hidden;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+}
+
+.media {
+    aspect-ratio: 4 / 3;
+}
+
+.body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-4);
+}
+
+.line {
+    height: 14px;
+    border-radius: 6px;
+}
+
+.lineMedium {
+    width: 70%;
+}
+
+.lineShort {
+    width: 40%;
+}
+
+.shimmer {
+    background: linear-gradient(90deg, #eceef5 25%, #f6f7fb 50%, #eceef5 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.4s linear infinite;
+}
+
+@keyframes shimmer {
+    from {
+        background-position: 200% 0;
+    }
+
+    to {
+        background-position: -200% 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .shimmer {
+        animation: none;
+    }
+}

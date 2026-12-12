@@ -15,8 +15,7 @@ export class MockPetsRepository implements PetsRepository {
   }
 
   async list(query: PetsQuery): Promise<PetsPage> {
-    const filtered = applyPetsFilters(this.dataset.get(query.locale), query, this.searcher)
-    const ordered = query.sort === 'old' ? filtered.reverse() : filtered
+    const ordered = applyPetsFilters(this.dataset.get(query.locale), query, this.searcher)
 
     const offset = decodeCursor(query.cursor)
     const items = ordered.slice(offset, offset + query.limit)

@@ -1,11 +1,32 @@
 {
   "Metadata": {
-    "title": "Izgubljeni ljubimci: pretraga i pronalazak",
-    "description": "Pronađite izgubljenog ljubimca u Beogradu ili pomozite da se tuđi vrati kući."
+    "title": "Nestali ljubimci Bariča",
+    "description": "Najnoviji oglasi iz Bariča."
   },
   "Home": {
-    "title": "Izgubljeni ljubimci Beograda",
-    "subtitle": "Lista oglasa uskoro stiže."
+    "title": "Nestali ljubimci Bariča",
+    "subtitle": "Najnoviji oglasi iz Bariča."
+  },
+  "PetsFeed": {
+    "errorTitle": "Učitavanje oglasa nije uspelo",
+    "errorDescription": "Proverite vezu i pokušajte ponovo.",
+    "retry": "Pokušaj ponovo",
+    "emptyTitle": "Ništa nije pronađeno",
+    "emptyDescription": "Za sada nema oglasa po vašem upitu.",
+    "loading": "Učitavamo oglase"
+  },
+  "Pet": {
+    "ageUnknown": "Starost nepoznata",
+    "ageMonths": "{count, plural, one {# mesec} few {# meseca} other {# meseci}}",
+    "ageYears": "{count, plural, one {# godina} few {# godine} other {# godina}}",
+    "dateLost": "Nestanak: {date}",
+    "dateFound": "Pronalazak: {date}",
+    "dateSeeking": "Objavljeno {date}"
+  },
+  "PhotoCarousel": {
+    "previous": "Prethodna fotografija",
+    "next": "Sledeća fotografija",
+    "goTo": "Fotografija {number} od {total}"
   },
   "Species": {
     "cat": "Mačka",
@@ -38,5 +59,19 @@
     "mladenovac": "Mladenovac",
     "obrenovac": "Obrenovac",
     "sopot": "Sopot"
+  },
+  "Filters": {
+    "search": "Pretraga po imenu i opisu",
+    "species": "Vrsta",
+    "district": "Opština",
+    "status": "Status",
+    "anyStatus": "Bilo koji status",
+    "sort": "Sortiranje",
+    "relevance": "Po relevantnosti",
+    "reset": "Poništi filtere"
+  },
+  "Dropdown": {
+    "searchPlaceholder": "Pretraži listu",
+    "noResults": "Nema rezultata"
   }
 }

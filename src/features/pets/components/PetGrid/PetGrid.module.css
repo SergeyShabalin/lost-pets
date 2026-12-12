@@ -1,0 +1,17 @@
+.list {
+    position: relative;
+    width: 100%;
+}
+
+.canvas {
+    position: relative;
+    width: 100%;
+}
+
+.row {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: grid;
+    width: 100%;
+}
