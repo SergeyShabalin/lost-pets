@@ -6,5 +6,37 @@
   "Home": {
     "title": "Lost pets of Belgrade",
     "subtitle": "The listings feed is coming soon."
+  },
+  "Species": {
+    "cat": "Cat",
+    "dog": "Dog"
+  },
+  "PetStatus": {
+    "lost": "Lost",
+    "found": "Found",
+    "seeking_owner": "Looking for owner"
+  },
+  "SortOrder": {
+    "new": "Newest first",
+    "old": "Oldest first"
+  },
+  "Districts": {
+    "stari-grad": "Stari Grad",
+    "vracar": "Vračar",
+    "zvezdara": "Zvezdara",
+    "savski-venac": "Savski Venac",
+    "palilula": "Palilula",
+    "vozdovac": "Voždovac",
+    "rakovica": "Rakovica",
+    "cukarica": "Čukarica",
+    "novi-beograd": "Novi Beograd",
+    "zemun": "Zemun",
+    "surcin": "Surčin",
+    "grocka": "Grocka",
+    "barajevo": "Barajevo",
+    "lazarevac": "Lazarevac",
+    "mladenovac": "Mladenovac",
+    "obrenovac": "Obrenovac",
+    "sopot": "Sopot"
   }
 }

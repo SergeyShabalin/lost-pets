@@ -6,5 +6,37 @@
   "Home": {
     "title": "Пропавшие питомцы Белграда",
     "subtitle": "Лента объявлений скоро появится."
+  },
+  "Species": {
+    "cat": "Кошка",
+    "dog": "Собака"
+  },
+  "PetStatus": {
+    "lost": "Потерян",
+    "found": "Найден",
+    "seeking_owner": "Ищет хозяина"
+  },
+  "SortOrder": {
+    "new": "Сначала новые",
+    "old": "Сначала старые"
+  },
+  "Districts": {
+    "stari-grad": "Старый город",
+    "vracar": "Врачар",
+    "zvezdara": "Звездара",
+    "savski-venac": "Савски-Венац",
+    "palilula": "Палилула",
+    "vozdovac": "Вождовац",
+    "rakovica": "Раковица",
+    "cukarica": "Чукарица",
+    "novi-beograd": "Нови-Белград",
+    "zemun": "Земун",
+    "surcin": "Сурчин",
+    "grocka": "Гроцка",
+    "barajevo": "Барайево",
+    "lazarevac": "Лазаревац",
+    "mladenovac": "Младеновац",
+    "obrenovac": "Обреновац",
+    "sopot": "Сопот"
   }
 }
