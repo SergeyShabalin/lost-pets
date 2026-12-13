@@ -5,7 +5,9 @@
   },
   "Home": {
     "title": "Lost pets of Barič",
-    "subtitle": "The latest posts from Barič."
+    "subtitle": "The latest posts from Barič.",
+    "add": "Add a listing",
+    "find": "Search by photo"
   },
   "PetsFeed": {
     "errorTitle": "Could not load listings",
@@ -73,5 +75,31 @@
   "Dropdown": {
     "searchPlaceholder": "Search the list",
     "noResults": "No results"
+  },
+  "AddPet": {
+    "title": "New listing",
+    "back": "← Home",
+    "status": "Status",
+    "species": "Species",
+    "other": "Other",
+    "otherSpecies": "Which animal",
+    "name": "Name (if known)",
+    "color": "Color",
+    "age": "Age, years",
+    "district": "District",
+    "date": "Date lost or found",
+    "description": "Description",
+    "photos": "Photos (up to 5)",
+    "send": "Send",
+    "sending": "Sending…",
+    "done": "Thank you! The listing will appear after review.",
+    "error": "Could not send. Check the fields and photos (5 at most)."
+  },
+  "FindPet": {
+    "title": "Search by photo",
+    "back": "← Home",
+    "loading": "Looking for similar pets…",
+    "empty": "Nothing to compare with yet.",
+    "error": "Search failed. Try again later."
   }
 }

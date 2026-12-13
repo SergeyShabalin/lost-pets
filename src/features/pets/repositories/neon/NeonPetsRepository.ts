@@ -12,7 +12,8 @@ const SELECT = `
   select id::text as id, name, species, color, age_months as "ageMonths",
          description, district, status, photos, lost_at as "lostAt"
   from pets
-  where (cardinality($1::text[]) = 0 or species = any($1::text[]))
+  where approved
+    and (cardinality($1::text[]) = 0 or species = any($1::text[]))
     and (cardinality($2::text[]) = 0 or district = any($2::text[]))
     and ($3::text is null or status = $3::text)`
 
@@ -51,9 +52,9 @@ export class NeonPetsRepository implements PetsRepository {
   }
 
   async getSpecies(): Promise<ReadonlyArray<string>> {
-    const rows = (await this.sql.query('select distinct species from pets order by 1')) as Array<{
-      species: string
-    }>
+    const rows = (await this.sql.query(
+      'select distinct species from pets where approved order by 1'
+    )) as Array<{ species: string }>
 
     return [...new Set([...BUILT_IN_SPECIES, ...rows.map((row) => row.species)])]
   }

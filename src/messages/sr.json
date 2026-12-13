@@ -5,7 +5,9 @@
   },
   "Home": {
     "title": "Nestali ljubimci Bariča",
-    "subtitle": "Najnoviji oglasi iz Bariča."
+    "subtitle": "Najnoviji oglasi iz Bariča.",
+    "add": "Dodaj oglas",
+    "find": "Pretraga po fotografiji"
   },
   "PetsFeed": {
     "errorTitle": "Učitavanje oglasa nije uspelo",
@@ -73,5 +75,31 @@
   "Dropdown": {
     "searchPlaceholder": "Pretraži listu",
     "noResults": "Nema rezultata"
+  },
+  "AddPet": {
+    "title": "Novi oglas",
+    "back": "← Početna",
+    "status": "Status",
+    "species": "Vrsta",
+    "other": "Drugo",
+    "otherSpecies": "Koja životinja",
+    "name": "Ime (ako je poznato)",
+    "color": "Boja",
+    "age": "Starost, godine",
+    "district": "Opština",
+    "date": "Datum nestanka ili pronalaska",
+    "description": "Opis",
+    "photos": "Fotografije (do 5)",
+    "send": "Pošalji",
+    "sending": "Šaljemo…",
+    "done": "Hvala! Oglas će se pojaviti posle provere.",
+    "error": "Slanje nije uspelo. Proverite polja i fotografije (najviše 5)."
+  },
+  "FindPet": {
+    "title": "Pretraga po fotografiji",
+    "back": "← Početna",
+    "loading": "Tražimo slične…",
+    "empty": "Još nema fotografija za poređenje.",
+    "error": "Pretraga nije uspela. Pokušajte kasnije."
   }
 }
