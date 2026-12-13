@@ -1,36 +1,46 @@
+
 .panel {
     display: flex;
+    min-height: 220px;
     flex-direction: column;
     gap: var(--space-2);
     align-items: center;
+    justify-content: center;
     padding: var(--space-6) var(--space-4);
     text-align: center;
     background: var(--color-surface);
-    border: 1px dashed var(--color-border);
+    border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
 }
 
 .title {
     margin: 0;
     font-size: 1.25rem;
-    font-weight: 650;
+    font-weight: 750;
+    letter-spacing: -0.025em;
 }
 
 .description {
+    max-width: 420px;
     margin: 0;
     color: var(--color-text-muted);
+    font-size: 0.9375rem;
+    line-height: 1.6;
 }
 
 .action {
+    min-height: 44px;
     margin-top: var(--space-2);
-    padding: 10px 20px;
-    font-weight: 600;
+    padding: 0 var(--space-4);
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 650;
     color: var(--color-primary-contrast);
     cursor: pointer;
     background: var(--color-primary);
     border: 0;
-    border-radius: 999px;
-    transition: background 0.15s ease;
+    border-radius: var(--radius-md);
+    transition: background 0.2s ease;
 }
 
 .action:hover {

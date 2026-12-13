@@ -4,6 +4,8 @@
     "description": "The latest posts from Barič."
   },
   "Home": {
+    "brand": "Lost Pets",
+    "eyebrow": "Helping pets find their way home",
     "title": "Lost pets of Barič",
     "subtitle": "The latest posts from Barič.",
     "add": "Add a listing",
@@ -78,7 +80,12 @@
   },
   "AddPet": {
     "title": "New listing",
+    "eyebrow": "Help a pet find its way home",
     "back": "← Home",
+    "petInformation": "Pet information",
+    "locationDetails": "Location and date",
+    "uploadTitle": "Pet photos",
+    "uploadDescription": "Add up to 5 photos. Clear photos can help people identify the pet faster.",
     "status": "Status",
     "species": "Species",
     "other": "Other",
@@ -100,6 +107,14 @@
     "back": "← Home",
     "loading": "Looking for similar pets…",
     "empty": "Nothing to compare with yet.",
-    "error": "Search failed. Try again later."
+    "error": "Search failed. Try again later.",
+    "eyebrow": "Find similar pets",
+    "description": "Upload a photo to find similar animals among the published listings.",
+    "uploadTitle": "Pet photo",
+    "uploadDescription": "Choose a clear photo where the animal is easy to see.",
+    "choosePhoto": "Choose a photo",
+    "changePhoto": "Choose another photo",
+    "resultsEyebrow": "Search results",
+    "resultsTitle": "Similar pets"
   }
 }
