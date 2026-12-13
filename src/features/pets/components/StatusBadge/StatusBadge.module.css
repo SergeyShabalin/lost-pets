@@ -1,27 +1,32 @@
+
 .badge {
     display: inline-flex;
     align-items: center;
-    padding: 4px 10px;
+    padding: 5px 11px;
     font-size: 0.75rem;
-    font-weight: 600;
+    font-weight: 700;
     line-height: 1.4;
     color: var(--badge-fg);
     background: var(--badge-bg);
+    border: 1px solid var(--badge-border);
     border-radius: 999px;
-    box-shadow: 0 1px 4px rgb(21 24 38 / 12%);
+    backdrop-filter: blur(8px);
 }
 
 .lost {
     --badge-bg: #fee2e2;
     --badge-fg: #b91c1c;
+    --badge-border: #fecaca;
 }
 
 .found {
     --badge-bg: #dcfce7;
     --badge-fg: #15803d;
+    --badge-border: #bbf7d0;
 }
 
 .seekingOwner {
     --badge-bg: #fef3c7;
     --badge-fg: #b45309;
+    --badge-border: #fde68a;
 }

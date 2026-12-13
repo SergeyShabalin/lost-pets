@@ -1,30 +1,389 @@
+
+.page {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: var(--space-5) var(--space-4) var(--space-6);
+}
+
+.back {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.back:hover {
+    color: var(--color-primary);
+}
+
+.heading {
+    margin: var(--space-6) 0 var(--space-5);
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--color-primary);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.025em;
+}
+
+.heading h1 {
+    margin: var(--space-2) 0 0;
+    font-size: clamp(1.9rem, 5vw, 2.7rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 1.15;
+}
+
 .form {
     display: grid;
     gap: var(--space-4);
+}
+
+.section {
+    display: grid;
+    gap: var(--space-4);
+    padding: clamp(var(--space-4), 4vw, var(--space-5));
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+}
+
+.sectionHeading {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.sectionNumber {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 auto;
+    place-items: center;
+    color: var(--color-primary);
+    font-size: 0.75rem;
+    font-weight: 800;
+    background: color-mix(in srgb, var(--color-primary) 10%, white);
+    border-radius: var(--radius-sm);
+}
+
+.sectionTitle {
+    margin: 0;
+    font-size: 1.0625rem;
+    font-weight: 750;
+    letter-spacing: -0.025em;
+}
+
+.fields {
+    display: grid;
+    gap: var(--space-4);
+}
+
+.field {
+    display: grid;
+    min-width: 0;
+    gap: var(--space-2);
+    font-size: 0.875rem;
+    font-weight: 650;
+}
+
+.field input,
+.field select,
+.field textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 48px;
+    padding: var(--space-3);
+    color: var(--color-text);
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 400;
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    outline: none;
+    transition:
+            border-color 0.2s ease,
+            box-shadow 0.2s ease,
+            background 0.2s ease;
+}
+
+.field input:hover,
+.field select:hover,
+.field textarea:hover {
+    border-color: color-mix(in srgb, var(--color-primary) 40%, var(--color-border));
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    background: var(--color-surface);
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-primary) 14%, transparent);
+}
+
+.field textarea {
+    min-height: 130px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+    color: var(--color-text-muted);
+}
+
+.fieldRow {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+}
+
+.uploadDescription {
+    margin: calc(-1 * var(--space-2)) 0 0;
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+
+.photoGrid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-3);
+}
+
+.photoPreview,
+.upload {
+    position: relative;
+    display: grid;
+    min-width: 0;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+}
+
+.photoPreview {
+    background: var(--color-bg);
+    border: 1px solid var(--color-border);
+}
+
+.photoPreview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.removePhoto {
+    position: absolute;
+    top: var(--space-2);
+    right: var(--space-2);
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    color: white;
+    font-size: 1.25rem;
+    line-height: 1;
+    background: rgb(21 24 38 / 70%);
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.removePhoto:hover {
+    background: rgb(185 28 28 / 90%);
+}
+
+.upload {
+    align-content: center;
+    justify-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3);
+    color: var(--color-text-muted);
+    text-align: center;
+    background: var(--color-bg);
+    border: 1.5px dashed var(--color-border);
+    cursor: pointer;
+    transition:
+            border-color 0.2s ease,
+            background 0.2s ease,
+            color 0.2s ease;
+}
+
+.upload:hover {
+    color: var(--color-primary);
+    background: color-mix(in srgb, var(--color-primary) 5%, var(--color-bg));
+    border-color: var(--color-primary);
+}
+
+.upload input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+}
+
+.uploadIcon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    color: var(--color-primary);
+    font-size: 1.75rem;
+    font-weight: 400;
+    background: color-mix(in srgb, var(--color-primary) 10%, white);
+    border-radius: 50%;
+}
+
+.uploadTitle {
+    font-size: 0.8125rem;
+    font-weight: 700;
+}
+
+.submit,
+.primaryButton {
+    display: flex;
+    width: 100%;
+    min-height: 54px;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    color: var(--color-primary-contrast);
+    font: inherit;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    text-decoration: none;
+    background: var(--color-primary);
+    border: 0;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition:
+            background 0.2s ease,
+            transform 0.2s ease,
+            opacity 0.2s ease;
+}
+
+.submit:hover:not(:disabled),
+.primaryButton:hover {
+    background: var(--color-primary-hover);
+    transform: translateY(-1px);
+}
+
+.submit:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.error {
+    margin: 0;
+    padding: var(--space-3);
+    color: #b91c1c;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    border-radius: var(--radius-md);
+}
+
+.spinner {
+    width: 17px;
+    height: 17px;
+    border: 2px solid rgb(255 255 255 / 40%);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+}
+
+.success {
+    display: grid;
+    justify-items: center;
+    gap: var(--space-4);
     max-width: 560px;
-    margin: 0 auto;
-    padding: var(--space-6) var(--space-4);
+    margin: 12vh auto 0;
+    padding: clamp(var(--space-5), 6vw, var(--space-6));
+    text-align: center;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+}
 
-    label {
-        display: grid;
-        gap: var(--space-1);
+.successIcon {
+    display: grid;
+    width: 68px;
+    height: 68px;
+    place-items: center;
+    color: #15803d;
+    font-size: 2rem;
+    font-weight: 800;
+    background: #dcfce7;
+    border-radius: 50%;
+}
+
+.successContent {
+    display: grid;
+    gap: var(--space-2);
+}
+
+.successContent h1 {
+    margin: 0;
+    font-size: clamp(1.25rem, 4vw, 1.75rem);
+    line-height: 1.35;
+    letter-spacing: -0.03em;
+}
+
+.primaryButton {
+    width: auto;
+    min-width: 180px;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 520px) {
+    .page {
+        padding: var(--space-4) var(--space-3) var(--space-6);
     }
 
-    input,
-    select,
-    textarea,
-    button {
-        min-width: 0;
-        min-height: 44px;
-        padding: var(--space-2) var(--space-3);
-        background: var(--color-surface);
-        border: 1px solid var(--color-border);
-        border-radius: var(--radius-sm);
+    .heading {
+        margin: var(--space-5) 0;
     }
 
-    button {
-        cursor: pointer;
-        color: var(--color-primary-contrast);
-        background: var(--color-primary);
+    .fieldRow {
+        grid-template-columns: 1fr;
+    }
+
+    .photoGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .spinner {
+        animation: none;
+    }
+
+    .back,
+    .field input,
+    .field select,
+    .field textarea,
+    .upload,
+    .submit,
+    .primaryButton {
+        transition: none;
     }
 }

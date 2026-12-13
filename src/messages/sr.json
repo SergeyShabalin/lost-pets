@@ -4,6 +4,8 @@
     "description": "Najnoviji oglasi iz Bariča."
   },
   "Home": {
+    "brand": "Nestali ljubimci",
+    "eyebrow": "Pomažemo ljubimcima da se vrate kući",
     "title": "Nestali ljubimci Bariča",
     "subtitle": "Najnoviji oglasi iz Bariča.",
     "add": "Dodaj oglas",
@@ -78,7 +80,12 @@
   },
   "AddPet": {
     "title": "Novi oglas",
+    "eyebrow": "Pomozite ljubimcu da pronađe put kući",
     "back": "← Početna",
+    "petInformation": "Informacije o ljubimcu",
+    "locationDetails": "Mesto i datum",
+    "uploadTitle": "Fotografije ljubimca",
+    "uploadDescription": "Dodajte do 5 fotografija. Jasne fotografije mogu pomoći da se ljubimac brže pronađe.",
     "status": "Status",
     "species": "Vrsta",
     "other": "Drugo",
@@ -100,6 +107,14 @@
     "back": "← Početna",
     "loading": "Tražimo slične…",
     "empty": "Još nema fotografija za poređenje.",
-    "error": "Pretraga nije uspela. Pokušajte kasnije."
+    "error": "Pretraga nije uspela. Pokušajte kasnije.",
+    "eyebrow": "Pretraga sličnih ljubimaca",
+    "description": "Otpremite fotografiju da biste pronašli slične životinje među objavljenim oglasima.",
+    "uploadTitle": "Fotografija ljubimca",
+    "uploadDescription": "Izaberite jasnu fotografiju na kojoj se životinja dobro vidi.",
+    "choosePhoto": "Izaberite fotografiju",
+    "changePhoto": "Izaberite drugu fotografiju",
+    "resultsEyebrow": "Rezultati pretrage",
+    "resultsTitle": "Slični ljubimci"
   }
 }
